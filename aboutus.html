@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — The Immersion Path</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+    body{background:#fff;color:#333;line-height:1.7;}
+
+    .top-nav{background:darkblue;color:white;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;}
+    .brand{font-weight:bold;font-size:17px;}
+    .menu-btn{background:none;border:none;color:white;font-size:24px;cursor:pointer;}
+
+    .drawer{position:fixed;top:0;right:-280px;width:280px;height:100%;background:white;box-shadow:-2px 0 8px #0003;transition:right 0.3s ease;padding-top:60px;z-index:200;}
+    .drawer.open{right:0;}
+    .drawer a{display:block;padding:14px 20px;text-decoration:none;color:#333;font-weight:500;}
+    .drawer a:hover{background:#e0e7ff;}
+    .close-btn{position:absolute;top:12px;right:16px;border:none;background:none;font-size:24px;cursor:pointer;}
+
+    .container{max-width:900px;margin:30px auto;padding:20px;}
+    h2{color:darkblue;margin-bottom:15px;}
+    .subtext{color:#555;margin-bottom:25px;}
+    h3{color:darkblue;margin-top:25px;margin-bottom:10px;}
+  </style>
+</head>
+<body>
+  <div class="top-nav">
+    <div class="brand">The Immersion Path</div>
+    <button class="menu-btn" onclick="openDrawer()">☰</button>
+  </div>
+
+  <div class="drawer" id="drawer">
+    <button class="close-btn" onclick="closeDrawer()">×</button>
+    <a href="home.html">🏠 Home</a>
+    <a href="partners.html">🤝 Partners</a>
+    <a href="interview.html">🎤 Interview</a>
+    <a href="guidelines.html">📋 Guidelines</a>
+    <a href="aboutus.html">ℹ️ About Us</a>
+    <a href="acknowledgement.html">🙏 Acknowledgement</a>
+  </div>
+
+  <div class="container">
+    <h2>ℹ️ About The Immersion Path</h2>
+    <p class="subtext"><em>To all Senior High Students: Bridging the gap between classroom learning and workplace readiness for every Grade 12 student.</em></p>
+
+    <p><strong>The Immersion Path is your all‑in‑one guide created for every Senior High School student preparing for their Work Immersion journey.</strong></p>
+
+    <h3>Our Vision</h3>
+    <p>To establish a seamless, highly accessible, and standardized digital transition experience for all Senior High School students of Taytay Senior High School as they step into their work immersion deployments.</p>
+
+    <h3>Our Mission</h3>
+    <p>To eliminate information bottlenecks, reduce pre‑deployment anxiety, and provide a centralized, reliable repository of guidelines, strand tasks, and safety protocols that empower every student to succeed in their chosen workplaces.</p>
+
+    <h3>Our Core Purpose</h3>
+    <p>During work immersion, students often face fragmented communication, scattered group chat announcements, and unclear expectations about what they are supposed to do in the field.</p>
+    <p>Many students get confused about requirements, schedules, proper attire, and where they will be deployed. This portal was made to make everything clear, organized, and easy to find. It aims to give every student the confidence and knowledge they need before stepping into their chosen workplace.</p>
+    <p>This platform was built to solve that exact problem. By bringing together DepEd guidelines, strand duties, workplace ethics, safety reminders, partner information, and interview preparation materials in one easy‑to‑access portal, every Senior High student can be fully prepared before deployment.</p>
+
+    <p style="margin-top:25px;font-weight:bold;text-align:center;">We hope this portal helps you enjoy and make the most of your Work Immersion experience. Go out there, learn new things, and show everyone what Senior High students can do! 💪</p>
+  </div>
+
+  <script>
+    function openDrawer(){document.getElementById('drawer').classList.add('open');}
+    function closeDrawer(){document.getElementById('drawer').classList.remove('open');}
+  </script>
+</body>
+</html>

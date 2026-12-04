@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partners — The Immersion Path</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+    body{background:#fff;color:#333;line-height:1.7;}
+
+    .top-nav{background:darkblue;color:white;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;}
+    .brand{font-weight:bold;font-size:17px;}
+    .menu-btn{background:none;border:none;color:white;font-size:24px;cursor:pointer;}
+
+    .drawer{position:fixed;top:0;right:-280px;width:280px;height:100%;background:white;box-shadow:-2px 0 8px #0003;transition:right 0.3s ease;padding-top:60px;z-index:200;}
+    .drawer.open{right:0;}
+    .drawer a{display:block;padding:14px 20px;text-decoration:none;color:#333;font-weight:500;}
+    .drawer a:hover{background:#e0e7ff;}
+    .close-btn{position:absolute;top:12px;right:16px;border:none;background:none;font-size:24px;cursor:pointer;}
+
+    .container{max-width:900px;margin:30px auto;padding:20px;}
+    h2{color:darkblue;margin-bottom:15px;}
+    .subtext{color:#555;margin-bottom:25px;}
+    .category-title{background:darkblue;color:white;padding:10px;border-radius:8px;margin:30px 0 15px;}
+    .partner-card{background:#f8f9ff;padding:20px;border-radius:10px;margin:20px 0;box-shadow:0 2px 6px #0002;}
+    .image-box{width:100%;border-radius:10px;margin:15px 0;overflow:hidden;background:#eee;min-height:220px;display:flex;align-items:center;justify-content:center;color:#777;}
+    img{width:100%;height:auto;display:block;}
+    .map-link{display:inline-block;margin-top:12px;background:darkblue;color:white;padding:8px 14px;border-radius:6px;text-decoration:none;}
+    .map-link:hover{background:#003399;}
+  </style>
+</head>
+<body>
+  <div class="top-nav">
+    <div class="brand">The Immersion Path</div>
+    <button class="menu-btn" onclick="openDrawer()">☰</button>
+  </div>
+
+  <div class="drawer" id="drawer">
+    <button class="close-btn" onclick="closeDrawer()">×</button>
+    <a href="home.html">🏠 Home</a>
+    <a href="partners.html">🤝 Partners</a>
+    <a href="interview.html">🎤 Interview</a>
+    <a href="guidelines.html">📋 Guidelines</a>
+    <a href="aboutus.html">ℹ️ About Us</a>
+    <a href="acknowledgement.html">🙏 Acknowledgement</a>
+  </div>
+
+  <div class="container">
+    <h2>🤝 PARTNERS</h2>
+    <p class="subtext"><em>"Connecting Taytay Senior High School talent with community and industry partners."</em></p>
+    <p>Where You Will Train: Our Partner Institutions<br>Explore the local government offices and educational institutions across Taytay where TechPro students complete their Work Immersion. Browse each site below to see the workplace setting, and typical day‑to‑day tasks.</p>
+
+    <h3 class="category-title">GOVERNMENT / LGU</h3>
+
+    <div class="partner-card">
+      <h4>Municipal Government of Taytay (Munisipyo)</h4>
+      <div class="image-box">
+        <img src="Munisipyo .png" alt="Municipal Government of Taytay">
+      </div>
+      <p><strong>What Students Actually Do:</strong> Depending on department placement, students assist with clerical encoding, records routing, general services support, and official event hosting.</p>
+      <p><strong>Location:</strong> Don Hilario Cruz Avenue (CME Compound), Brgy. San Juan (right beside Club Manila East and near the Taytay Tiangge complex).</p>
+      <a class="map-link" href="https://maps.app.goo.gl/1qXAKaE874xgoz4M9" target="_blank" rel="noopener noreferrer">📍 View on Google Maps</a>
+    </div>
+
+    <div class="partner-card">
+      <h4>Barangay San Juan, Taytay</h4>
+     <div class="image-box">
+        <img src="Barangay San Juan.png" alt="Barangay San Juan Taytay">
+      </div>
+      <p><strong>What Students Actually Do:</strong> Trainees assist staff with front‑desk operations, data encoding, printing and organizing barangay documents, and general facility or event support.</p>
+      <p><strong>Location:</strong> Tanchoco Avenue, Brgy. San Juan (near the Taytay Tiangge / Highway 2000 area).</p>
+      <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Barangay+San+Juan+Hall+Tanchoco+Avenue+Taytay+Rizal" target="_blank" rel="noopener noreferrer">📍 View on Google Maps</a>
+    </div>
+
+    <div class="partner-card">
+      <h4>Sangguniang Kabataan (SK) – Barangay San Juan, Taytay</h4>
+      <div class="image-box">
+        <img src="Sk San Juan .png" alt="SK Barangay San Juan Taytay">
+      </div>
+      <p><strong>What Students Actually Do:</strong> Students support youth activities through basic digital layouts, audio‑visual setup, event logistics, and refreshment or hospitality coordination.</p>
+      <p><strong>Location:</strong> Housed within the Barangay San Juan Hall / Multi‑Purpose Complex (Tanchoco Ave. / Rosario St. area, Brgy. San Juan).</p>
+      <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Barangay+San+Juan+Multi+Purpose+Complex+Taytay+Rizal" target="_blank" rel="noopener noreferrer">📍 View on Google Maps</a>
+    </div>
+
+    <div class="partner-card">
+      <h4>Barangay Dolores, Taytay</h4>
+      <div class="image-box">
+        <img src="Barangay Dolores .png" alt="Barangay Dolores Taytay">
+      </div>
+      <p><strong>What Students Actually Do:</strong> Students assist staff with resident record encoding, file sorting, front‑desk support, and logistical or hospitality assistance during community assemblies.</p>
+      <p><strong>Location:</strong> 78 Mahinhin Street, Brgy. Dolores (walking distance from Taytay Poblacion / St. John the Baptist Parish area).</p>
+      <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Barangay+Dolores+Hall+78+Mahinhin+Street+Taytay+Rizal" target="_blank" rel="noopener noreferrer">📍 View on Google Maps</a>
+    </div>
+
+    <h3 class="category-title">EDUCATIONAL INSTITUTIONS</h3>
+
+    <div class="partner-card">
+      <h4>Taytay Senior High School</h4>
+      
+      <div class="image-box">
+        <img src="TAYSEN.png" alt="Taytay Senior High School">
+      </div>
+      <p><strong>What Students Actually Do:</strong> Students gain workplace familiarity through office encoding, file management, laboratory and workshop support, and campus event logistics.</p>
+      <p><strong>Location:</strong> Binhing Pag‑asa Street, Brgy. Dolores (near the Dolores / Tikling corridor).</p>
+      <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Taytay+Senior+High+School+Binhing+Pag+asa+Street+Barangay+Dolores+Taytay+Rizal" target="_blank" rel="noopener noreferrer">📍 View on Google Maps</a>
+    </div>
+
+    <div class="partner-card">
+      <h4>Muzon National High School</h4>
+      <div class="image-box">
+        <img src="Muzon National High School .png" alt="Muzon National High School">
+      </div>
+      <p><strong>What Students Actually Do:</strong> Trainees help with records encoding, document reproduction, basic computer and facility upkeep, and school canteen or event support.</p>
+      <p><strong>Location:</strong> Narra St., San Miguel Subdivision, Brgy. Muzon (accessible off Manila East Road near Muzon junction).</p>
+      <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Muzon+National+High+School+Narra+Street+San+Miguel+Subdivision+Barangay+Muzon+Taytay+Rizal" target="_blank" rel="noopener noreferrer">📍 View on Google Maps</a>
+    </div>
+
+    <div class="partner-card">
+      <h4>Dolores Elementary School</h4>
+      <<div class="image-box">
+        <img src="Dolores Elementary School .png" alt="Dolores Elementary School">
+      </div>
+      <p><strong>What Students Actually Do:</strong> Trainees assist with clerical encoding, organizing records, preparing printed materials, and supporting campus upkeep or feeding programs.</p>
+      <p><strong>Location:</strong> 68 Mahinhin Street, Brgy. Dolores (right along the same street as Dolores Barangay Hall).</p>
+      <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Dolores+Elementary+School+68+Mahinhin+Street+Barangay+Dolores+Taytay+Rizal" target="_blank" rel="noopener noreferrer">📍 View on Google Maps</a>
+    </div>
+
+    <div class="partner-card">
+      <h4>Raises Montessori Academy</h4>
+       <div class="image-box">
+        <img src="RAISES MONTESSORI ACADEMY .png" alt="Raises Montessori Academy">
+      </div>
+      <p><strong>What Students Actually Do:</strong> Trainees observe private‑school operations while assisting with basic computer tasks, filing, front‑desk support, and school event hospitality.</p>
+      <p><strong>Location:</strong> Serdeña St., San Francisco Village, Brgy. Muzon (just off Manila East Road near the Muzon area).</p>
+      <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Raises+Montessori+Academy+Serdena+Street+San+Francisco+Village+Barangay+Muzon+Taytay+Rizal" target="_blank" rel="noopener noreferrer">📍 View on Google Maps</a>
+    </div>
+
+    <h3 class="category-title">FOOD CHAINS</h3>
+
+    <div class="partner-card">
+      <h4>Partner Fast‑Food Chains (Taytay Branches)</h4>
+       <div class="image-box">
+        <img src="FAST FOOD CHAINS .png" alt="Fast Food Chains Taytay">
+      </div>
+      <p><strong>What Students Actually Do:</strong> Trainees assist store crew with basic food preparation, packaging and order assembly, dining area sanitation, inventory stocking, and customer service support under strict food‑safety standards.</p>
+      <p><strong>Location:</strong> Assigned across various branches in Taytay such as Manila East Road, Taytay Poblacion, Tikling Junction, and Muzon.</p>
+      <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Fast+Food+Chains+Taytay+Rizal" target="_blank" rel="noopener noreferrer">📍 View on Google Maps</a>
+    </div>
+
+    <p style="margin-top:25px;font‑style:italic;">Note: Actual tasks vary per department and supervisor discretion. Work immersion focuses on building workplace readiness, professionalism, and foundational technical/operational support.</p>
+  </div>
+
+  <script>
+    function openDrawer(){document.getElementById('drawer').classList.add('open');}
+    function closeDrawer(){document.getElementById('drawer').classList.remove('open');}
+  </script>
+</body>
+</html>

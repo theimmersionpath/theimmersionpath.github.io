@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — The Immersion Path</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+    body{background:#fff;color:#333;line-height:1.7;padding-bottom:90px;}
+
+    .top-nav{background:darkblue;color:white;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;}
+    .brand{font-weight:bold;font-size:17px;}
+    .menu-btn{background:none;border:none;color:white;font-size:24px;cursor:pointer;}
+
+    .drawer{position:fixed;top:0;right:-280px;width:280px;height:100%;background:white;box-shadow:-2px 0 8px #0003;transition:right 0.3s ease;padding-top:60px;z-index:200;}
+    .drawer.open{right:0;}
+    .drawer a{display:block;padding:14px 20px;text-decoration:none;color:#333;font-weight:500;}
+    .drawer a:hover{background:#e0e7ff;}
+    .close-btn{position:absolute;top:12px;right:16px;border:none;background:none;font-size:24px;cursor:pointer;}
+
+    .container{max-width:900px;margin:30px auto;padding:20px;}
+    h1{color:darkblue;margin-bottom:15px;}
+    h2{color:darkblue;margin-top:25px;margin-bottom:10px;}
+    .subtext{color:#555;margin-bottom:25px;}
+
+    .emergency-float {
+        position: fixed;
+        bottom: 15px;
+        left: 15px;
+        right: 15px;
+        background-color: #0052cc;
+        color: white;
+        padding: 12px 16px;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+        z-index: 99;
+        font-size: 13px;
+        text-align: center;
+    }
+    .emergency-float strong {
+        font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="top-nav">
+    <div class="brand">The Immersion Path</div>
+    <button class="menu-btn" onclick="openDrawer()">☰</button>
+  </div>
+
+  <div class="drawer" id="drawer">
+    <button class="close-btn" onclick="closeDrawer()">×</button>
+    <a href="home.html">🏠 Home</a>
+    <a href="partners.html">🤝 Partners</a>
+    <a href="interview.html">🎤 Interview</a>
+    <a href="guidelines.html">📋 Guidelines</a>
+    <a href="aboutus.html">ℹ️ About Us</a>
+    <a href="acknowledgement.html">🙏 Acknowledgement</a>
+  </div>
+
+  <div class="container">
+    <h1>The Immersion Path</h1>
+    <p class="subtext">Welcome to the official Work Immersion Information Portal for Senior High School students at Taytay Senior High School. Explore our partnered institutions across Taytay, prepare for your deployment screening, and review workplace standards, all in one place.</p>
+
+    <h2>Technical‑Professional (TechPro) Track</h2>
+    <p><strong>Built for Technical‑Professional (TechPro) Students at Taytay Senior High School</strong></p>
+    <p>This portal is dedicated exclusively to Senior High School trainees under the Technical‑Professional (TechPro) Track at Taytay Senior High School. Our Work Immersion program connects students with local government offices, schools, and commercial establishments across Taytay where they can apply practical skills, build workplace discipline, and gain real operational experience across three core specializations:</p>
+    <ul style="padding-left:25px;">
+      <li><strong>Information and Communications Technology (ICT)</strong><br>Developing digital productivity, basic computer and printer troubleshooting, data encoding, and office tech support.</li>
+      <li><strong>Shielded Metal Arc Welding (SMAW)</strong><br>Practicing workshop safety, basic metal fabrication assistance, equipment care, and facility maintenance.</li>
+      <li><strong>Home Economics / Culinary</strong><br>Applying food preparation support, kitchen sanitation, customer hospitality, and food‑service logistics.</li>
+    </ul>
+
+    <h2>Everything You Need Before Day One</h2>
+    <ul style="padding-left:25px;">
+      <li><strong>Partner Directory</strong><br>Browse verified deployment venues across Taytay, complete with photos, daily task overviews, and location details.</li>
+      <li><strong>Mock Interview Guide</strong><br>Review common work immersion screening questions and sample answers so you can walk into your interview with confidence.</li>
+      <li><strong>Immersion Standards</strong><br>Check required dress codes, duty shift hours, documentary requirements, and workplace conduct rules before deployment.</li>
+    </ul>
+
+    <p style="margin-top:20px;font-weight:bold;text-align:center;">Get Prepared. Get Deployed. Explore the hub now.</p>
+  </div>
+
+  <div class="emergency-float">
+    <strong>🚨 TAYTAY EMERGENCY HOTLINES</strong><br>
+    Command Center: 0985‑488‑3352 / 8254‑0431 | MDRRMO: 0952‑619‑9511<br>
+    Police: 0917‑163‑3556 | BFP: 0917‑148‑9964
+  </div>
+
+  <script>
+    function openDrawer(){document.getElementById('drawer').classList.add('open');}
+    function closeDrawer(){document.getElementById('drawer').classList.remove('open');}
+  </script>
+</body>
+</html>

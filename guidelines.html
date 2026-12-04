@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guidelines — The Immersion Path</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+    body{background:#fff;color:#333;line-height:1.7;}
+
+    .top-nav{background:darkblue;color:white;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;}
+    .brand{font-weight:bold;font-size:17px;}
+    .menu-btn{background:none;border:none;color:white;font-size:24px;cursor:pointer;}
+
+    .drawer{position:fixed;top:0;right:-280px;width:280px;height:100%;background:white;box-shadow:-2px 0 8px #0003;transition:right 0.3s ease;padding-top:60px;z-index:200;}
+    .drawer.open{right:0;}
+    .drawer a{display:block;padding:14px 20px;text-decoration:none;color:#333;font-weight:500;}
+    .drawer a:hover{background:#e0e7ff;}
+    .close-btn{position:absolute;top:12px;right:16px;border:none;background:none;font-size:24px;cursor:pointer;}
+
+    .container{max-width:900px;margin:30px auto;padding:20px;}
+    h2{color:darkblue;margin-bottom:15px;}
+    .subtext{color:#555;margin-bottom:25px;}
+    h3{color:darkblue;margin-top:30px;margin-bottom:12px;}
+    ul{padding-left:25px;}
+
+    .accordion-item{border:1px solid #cce0ff;border-radius:10px;margin:15px 0;overflow:hidden;}
+    .accordion-btn{width:100%;background:#e6f0ff;border:none;padding:15px;text-align:left;font-size:16px;font-weight:bold;color:darkblue;cursor:pointer;}
+    .accordion-content{display:none;padding:15px;background:#fff;}
+  </style>
+</head>
+<body>
+  <div class="top-nav">
+    <div class="brand">The Immersion Path</div>
+    <button class="menu-btn" onclick="openDrawer()">☰</button>
+  </div>
+
+  <div class="drawer" id="drawer">
+    <button class="close-btn" onclick="closeDrawer()">×</button>
+    <a href="home.html">🏠 Home</a>
+    <a href="partners.html">🤝 Partners</a>
+    <a href="interview.html">🎤 Interview</a>
+    <a href="guidelines.html">📋 Guidelines</a>
+    <a href="aboutus.html">ℹ️ About Us</a>
+    <a href="acknowledgement.html">🙏 Acknowledgement</a>
+  </div>
+
+  <div class="container">
+    <h2>📋 Work Immersion Standards & Guidelines</h2>
+    <p class="subtext"><em>Every Senior High School trainee represents the school during deployment. Review the required attire, duty schedules, pre‑deployment documents, and workplace conduct rules below.</em></p>
+
+    <h3>✅ PRE‑DEPLOYMENT CHECKLIST</h3>
+    <ul>
+      <li>Parent / Guardian Consent Form (signed)</li>
+      <li>Student Resume / Bio‑Data with formal 2x2 ID photo</li>
+      <li>Application Letter addressed to the partner institution</li>
+      <li>Medical Certificate / Health Clearance (especially required for Home Economics / food‑service sites)</li>
+      <li>Barangay Clearance / School Endorsement Letter (if requested by the partner office)</li>
+      <li>Daily Time Record (DTR)</li>
+      <li>Work Immersion Portfolio</li>
+    </ul>
+
+    <h3>⏰ SHIFT SCHEDULES & ATTENDANCE</h3>
+    <ul>
+      <li><strong>Standard Duty Hours:</strong> Typically 8:00 AM – 5:00 PM (8 duty hours + 1‑hour lunch break), Monday to Friday, unless the partner institution assigns an adjusted shift.</li>
+      <li><strong>Total Immersion Hours:</strong> Complete the required 80 hours (or prescribed curriculum hours) of supervised workplace training.</li>
+      <li><strong>Punctuality:</strong> Arrive at least 15 minutes early before your shift starts and log your Daily Time Record (DTR) accurately.</li>
+      <li><strong>Absences & Tardiness:</strong> Unexcused absences are strictly prohibited. If sick or unable to report, notify both your Work Immersion Adviser and your Site Supervisor before your shift begins.</li>
+    </ul>
+
+    <h3>👔 DRESS CODE & GROOMING</h3>
+    <ul>
+      <li><strong>Prescribed Attire:</strong> Wear your official SHS uniform, designated TechPro specialization uniform (e.g., culinary/kitchen attire or workshop PPE), or partner‑approved smart casual wear as instructed by your adviser.</li>
+      <li><strong>School ID:</strong> Must be worn visibly at all times inside the deployment premises.</li>
+      <li><strong>Footwear:</strong> Closed‑toe black shoes or required safety/non‑slip footwear depending on the workstation.</li>
+      <li><strong>Grooming:</strong> Neat hairstyle (hair tied back/hairnet for Home Economics/Culinary), trimmed nails, minimal accessories, and no dangling jewelry or heavy makeup.</li>
+    </ul>
+
+    <h3>🤝 WORKPLACE REMINDERS & CONDUCT</h3>
+    <ul>
+      <li><strong>Respect Confidentiality:</strong> Never take photos of internal documents, resident records, or private office screens, and do not post sensitive workplace details on social media.</li>
+      <li><strong>Follow Phone Policies:</strong> Keep mobile phones on silent and avoid personal phone use during active duty hours unless permitted by your supervisor.</li>
+      <li><strong>Practice Workplace Etiquette:</strong> Greet staff politely, ask questions when unsure about a task, and take initiative during downtime.</li>
+      <li><strong>Prioritize Safety:</strong> Follow all safety protocols, equipment rules, and sanitation guidelines at your assigned site.</li>
+    </ul>
+
+    <h3>❓ FREQUENTLY ASKED QUESTIONS</h3>
+
+    <div class="accordion-item">
+      <button class="accordion-btn">Q: Can I choose which partner institution I will be deployed to?</button>
+      <div class="accordion-content">
+        <p>A: Deployment assignments are finalized by your Work Immersion Adviser based on slot availability, student specialization, and screening results. You may express a preference, but final placement depends on partner capacity.</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-btn">Q: What should I do if I get sick or have an emergency on a duty day?</button>
+      <div class="accordion-content">
+        <p>A: Inform both your Work Immersion Adviser and your Site Supervisor before your shift begins. Present a valid excuse letter or medical certificate upon returning, and coordinate with your adviser on how to make up missed hours.</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-btn">Q: Will I be doing advanced technical work right away?</button>
+      <div class="accordion-content">
+        <p>A: Tasks depend on the partner institution’s daily operations and supervisor discretion. Expect a mix of entry‑level technical support, clerical/operational assistance, and foundational workplace routines designed to build professionalism.</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-btn">Q: Is there a salary or allowance during Work Immersion?</button>
+      <div class="accordion-content">
+        <p>A: While partner institutions do not pay a daily salary—since Work Immersion is an academic requirement focused on training, Taytay Senior High School provides a ₱1,000 Work Immersion allowance/incentive to eligible students at the end of the school year (subject to completion of required hours and school clearance).</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-btn">Q: What happens if I lose my Daily Time Record (DTR) or forget to log in?</button>
+      <div class="accordion-content">
+        <p>A: Report it immediately to your Site Supervisor and Work Immersion Adviser so your attendance can be verified. Keep a clear photo backup of your signed DTR at the end of every week.</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-btn">Q: Who do I contact if I encounter a problem at my deployment site?</button>
+      <div class="accordion-content">
+        <p>A: Reach out directly to your assigned Work Immersion Adviser right away so they can coordinate properly with your site supervisor and resolve the concern.</p>
+      </div>
+    </div>
+
+    <h3>✅ All Set for Deployment?</h3>
+    <p>Double‑check your documents, uniform, and location the night before Day 1. For specific deployment concerns or schedule adjustments, coordinate directly with your Work Immersion Adviser.</p>
+  </div>
+
+  <script>
+    function openDrawer(){document.getElementById('drawer').classList.add('open');}
+    function closeDrawer(){document.getElementById('drawer').classList.remove('open');}
+
+    // Accordion script
+    const accordionBtns = document.querySelectorAll('.accordion-btn');
+    accordionBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const content = btn.nextElementSibling;
+        content.style.display = content.style.display === 'block' ? 'none' : 'block';
+      })
+    })
+  </script>
+</body>
+</html>

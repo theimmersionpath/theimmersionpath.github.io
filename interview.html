@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interview — The Immersion Path</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+    body{background:#fff;color:#333;line-height:1.7;}
+
+    .top-nav{background:darkblue;color:white;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;}
+    .brand{font-weight:bold;font-size:17px;}
+    .menu-btn{background:none;border:none;color:white;font-size:24px;cursor:pointer;}
+
+    .drawer{position:fixed;top:0;right:-280px;width:280px;height:100%;background:white;box-shadow:-2px 0 8px #0003;transition:right 0.3s ease;padding-top:60px;z-index:200;}
+    .drawer.open{right:0;}
+    .drawer a{display:block;padding:14px 20px;text-decoration:none;color:#333;font-weight:500;}
+    .drawer a:hover{background:#e0e7ff;}
+    .close-btn{position:absolute;top:12px;right:16px;border:none;background:none;font-size:24px;cursor:pointer;}
+
+    .container{max-width:900px;margin:30px auto;padding:20px;}
+    h2{color:darkblue;margin-bottom:15px;}
+    .subtext{color:#555;margin-bottom:25px;}
+    .image-space{width:100%;border-radius:10px;margin:15px 0;overflow:hidden;background:#eee;min-height:220px;display:flex;align-items:center;justify-content:center;color:#777;}
+    img{width:100%;height:auto;display:block;}
+  </style>
+</head>
+<body>
+  <div class="top-nav">
+    <div class="brand">The Immersion Path</div>
+    <button class="menu-btn" onclick="openDrawer()">☰</button>
+  </div>
+
+  <div class="drawer" id="drawer">
+    <button class="close-btn" onclick="closeDrawer()">×</button>
+    <a href="home.html">🏠 Home</a>
+    <a href="partners.html">🤝 Partners</a>
+    <a href="interview.html">🎤 Interview</a>
+    <a href="guidelines.html">📋 Guidelines</a>
+    <a href="aboutus.html">ℹ️ About Us</a>
+    <a href="acknowledgement.html">🙏 Acknowledgement</a>
+  </div>
+
+  <div class="container">
+    <h2>🎤 Work Immersion Mock Interview Guide</h2>
+    <p class="subtext"><em>Before being deployed to a partner institution, trainees undergo a brief screening interview. Review the sample questions and responses below to help you present yourself with confidence.</em></p>
+
+    <h3>MOCK INTERVIEW</h3>
+    <!-- ANG Q&A PICTURE DITO -->
+    <div class="image-space">
+      <img src="Messenger_creation_61C91EAD-99B1-499A-97B7-356B63F123D1.jpeg" alt="Mock Interview Q&A">
+    </div>
+    <div class="image-space">
+      <img src="Messenger_creation_1C6CA226-AAB1-4973-95E5-FC7061FE2059.jpeg" alt="Mock Interview Q&A">
+    </div>
+    <div class="image-space">
+      <img src="Messenger_creation_E59B4E37-9C0C-4BBF-BB93-74F99B8F0830.jpeg" alt="Mock Interview Q&A">
+    </div>
+    <div class="image-space">
+      <img src="Messenger_creation_46538771-BD41-481A-BA56-07B2D2D86D36.jpeg" alt="Mock Interview Q&A">
+    </div>
+    <div class="image-space">
+      <img src="Messenger_creation_AAA7B594-58DE-4417-AECF-6A4DC014279B.jpeg" alt="Mock Interview Q&A">
+    </div>
+    <div class="image-space">
+      <img src="Messenger_creation_9D678954-6A9E-4EA8-A048-AEAE6238AD1A.jpeg" alt="Mock Interview Q&A">
+    </div>
+
+    <h3>3 Tips for Mock Interview</h3>
+    <ul style="padding-left:25px;">
+      <li><strong>Arrive Early:</strong> Be at the interview venue at least 15 minutes before your scheduled slot.</li>
+      <li><strong>Dress Neatly:</strong> Wear your prescribed school or TechPro uniform with proper grooming and visible school ID.</li>
+      <li><strong>Keep It Clear & Polite:</strong> Speak clearly, maintain eye contact, and highlight your willingness to learn.</li>
+    </ul>
+
+    <p style="margin-top:25px;font-weight:bold;text-align:center;">“Speak clearly, show willingness, and let your TechPro training shine.”</p>
+  </div>
+
+  <script>
+    function openDrawer(){document.getElementById('drawer').classList.add('open');}
+    function closeDrawer(){document.getElementById('drawer').classList.remove('open');}
+  </script>
+</body>
+</html>
